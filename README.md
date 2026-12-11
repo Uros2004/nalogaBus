@@ -65,12 +65,3 @@ Vsebuje unit teste (parser, filter, grouper, formatter) in integracijski test
   trdo kodiranih indeksov `parts[0]`, `parts[2]` — bolj robustno na spremembe v
   vrstnem redu stolpcev.
 - Podpora poizvedbi za več postajališč naenkrat.
-
-## Uporaba AI orodij
-
-Pri izdelavi naloge sem uporabil AI (Claude). Konkretno je AI napisal:
-- `BusArrivalService.java` in `Main.java`
-- `parseGtfsTime()` helper metodo v `GtfsParser`
-
-Preostalo kodo (modeli, `GtfsParser` branje, `ArrivalTimeFilter`, `ArrivalGrouper`,
-`ArrivalFormatter`, teste) sem pisal sam.
